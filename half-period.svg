@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="204" viewBox="0 0 960 204" role="img" aria-labelledby="title desc">
+  <title id="title">An LNAV tie at half a period</title>
+  <desc id="desc">Week 1024 and week 2048 both transmit ten zero bits. Each is exactly 512 weeks from reference week 1536.</desc>
+  <rect width="960" height="204" rx="15" fill="#10233e"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <path d="M42 83H918" stroke="#57718f" stroke-width="2"/>
+    <path d="M120 83H840" stroke="#b6c7dc" stroke-width="3"/>
+    <path d="M210 77v12m90-12v12m90-12v12m180-12v12m90-12v12m90-12v12" stroke="#9eb5d0" stroke-width="2"/>
+    <g fill="#e3edfc" font-size="22" font-weight="500">
+      <text x="300" y="58">512 weeks</text>
+      <text x="660" y="58">512 weeks</text>
+    </g>
+    <g fill="#57e1c8" stroke="#10233e" stroke-width="4">
+      <circle cx="120" cy="83" r="12"/>
+      <circle cx="840" cy="83" r="12"/>
+    </g>
+    <path fill="#ffcb75" stroke="#10233e" stroke-width="4" d="M480 66l17 17-17 17-17-17z"/>
+    <g fill="#f7fafc" font-size="26" font-weight="650">
+      <text x="120" y="128">Week 1024</text>
+      <text x="480" y="128">Week 1536</text>
+      <text x="840" y="128">Week 2048</text>
+    </g>
+    <text x="480" y="163" fill="#ffcb75" font-size="21">Reference</text>
+    <g font-family="ui-monospace, monospace" font-size="21" fill="#57e1c8" letter-spacing="1">
+      <text x="120" y="163">0000000000</text>
+      <text x="840" y="163">0000000000</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+name = "gps-rollover"
+version = "0.1.0"
+license = "LicenseRef-MITNC-1.0"
+defaultTargets = ["GpsRollover", "gpsweek"]
+testDriver = "Tests"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "GpsRollover"
+
+[[lean_exe]]
+name = "gpsweek"
+root = "Main"
+
+[[lean_exe]]
+name = "Tests"
+root = "Tests"
